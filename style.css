@@ -1,0 +1,62 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eef3fb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+main {
+    width: 80%;
+    max-width: 600px;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #1e4e8c;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Botão grande e chamativo */
+#btnIniciar {
+    background-color: #1e4e8c;
+    color: white;
+    font-size: 20px;
+    padding: 18px 45px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnIniciar:hover {
+    background-color: #153a6d;
+    transform: scale(1.03);
+}
+
+/* Resultado */
+#output {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f9fbff;
+    border-radius: 8px;
+    border: 1px solid #d0e1f9;
+}
+
+#resultadoFinal {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #d97706;
+    font-size: 1.2em;
+}
